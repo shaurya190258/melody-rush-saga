@@ -29,7 +29,7 @@ i literally started from zero. never published an app before this. the hardest p
 
 ## 🏆 Recognition
 
-this project was recognized by hack club's stardance event in partnership with NASA. also received a small grant from hack club which was pretty cool.
+this project was recognized by hack club's stardance event in partnership with NASA.
 
 ## 📲 Try It
 
