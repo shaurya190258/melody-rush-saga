@@ -1,36 +1,23 @@
-## 📖 About This Project
+# Melody Rush Saga
 
-hey! i'm shaurya, an 11th grader from india. this is my first ever game and i built it completely on my own (with some help from AI for coding). it's part of hack club's stardance event with NASA.
+i made this game for stardance. its a rhythm game where you tap balls to music.
 
-honestly i started this knowing almost nothing about flutter. learned everything from youtube and trial and error. broke the app like 20 times before it finally worked lol
+## what it does
 
-## 🎮 How The Game Works
+you pick a song and tap falling balls. theres 7 songs. if you miss a ball the game ends. there are special balls like airplane that clears a lane and skull that kills you if you tap it.
 
-you tap glass balls that fall to a 180 bpm beat across 4 lanes. there's 7 songs to choose from. the background changes from day to night while you play — it's got clouds, sun, moon, stars and even tiny planets at night.
+## how i built it
 
-i added some special stuff:
-- ✈️ airplane — clears a whole lane when you tap it
-- 🛡️ shield — saves you from missing one ball
-- 💎 gems — collect 10 and you get bonus points
-- 💀 skull — if you tap this, game over instantly
-- 🔥 streak multiplier — longer streak = more points (up to 5x)
+i used flutter and dart. took me 2 months. didnt know anything when i started. learned from youtube.
 
-## 🛠️ How I Built It
+the hardest part was making it work on phones. it kept crashing and i had to rebuild it like 20 times. finally fixed it by changing one file.
 
-- flutter/dart (took me weeks to understand stateful widgets)
-- audioplayers package for the music
-- google admob for ads (banner and interstitial)
-- way too much time debugging why release mode kept crashing
-- spoiler: it was the mainactivity.kt file the whole time
+## try it
 
-## 📊 What I Learned
+https://play.google.com/store/apps/details?id=com.shaurya.melodyrush
 
-i literally started from zero. never published an app before this. the hardest part was figuring out why the app worked perfectly in debug mode but crashed instantly when i built the release version. 20+ failed builds and countless google searches later — turns out i needed a java mainactivity instead of kotlin. three months ago i wouldn't have understood a single word of what i just wrote.
+## video
 
-## 🏆 Recognition
+https://youtu.be/4D9alQeoLpk
 
-this project was recognized by hack club's stardance event in partnership with NASA.
-
-## 📲 Try It
-
-you can download it free on google play. works on android phones. if you actually play it and have feedback, i'd love to hear it — good or bad.
+thats it. thanks for reading.
